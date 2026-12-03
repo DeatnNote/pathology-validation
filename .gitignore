@@ -1,0 +1,7 @@
+data/*
+!data/.gitkeep
+mlruns/
+cache/
+__pycache__/
+*.pyc
+.pytest_cache/
